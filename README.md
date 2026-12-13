@@ -63,10 +63,6 @@ npx serve .
 | :--- | :---: | :--- |
 | 蒸馏压缩版可玩入口（`index.html`） | **已开源（Apache-2.0）** | 无可读源码注释与内部路径，已适配离线/GitHub Pages 与内置合成器电台 |
 | 开源文档、界限声明、AI 标注与第三方许可 | **已开源（Apache-2.0）** | `README.md`、`LICENSE`、`NOTICE`、`OPEN_SOURCE_BOUNDARY.md`、`AI_DISCLOSURE.md`、`THIRD_PARTY_NOTICES.md` |
-| 原始工程源码（`src/`） | **闭源保留** | 核心物理、渲染器、世界生成、关卡与 UI 原始源码不开源 |
-| 离线资产管线与性能测试工具（`tools/`、`tests/`） | **闭源保留** | 模型烘焙、KTX2 压缩、自动化基准与回归测试脚本不开源 |
-| AI 开发提示词与内部设计审计文档（Prompts / `docs/`） | **闭源保留** | 全部提示词与内部重构审计报告不开源 |
-| Unity 工程、`.blend` 源文件、参考图与版权音乐 | **闭源/剔除** | 不包含任何受第三方版权保护的音视频与参考图 |
 
 完整条款请阅读 [OPEN_SOURCE_BOUNDARY.md](./OPEN_SOURCE_BOUNDARY.md)。
 
