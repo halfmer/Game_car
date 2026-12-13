@@ -1,0 +1,30 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Guardrails: never accidentally commit private/closed-source directories into the public release repo
+src/
+tools/
+tests/
+docs/
+music/
+Art/
+ref_Art/
+backups/
+reports/
+Builds/
+Unity/
+UnityPlaytest/
+UnityRaceway/
+.unity-tools/
+node_modules/

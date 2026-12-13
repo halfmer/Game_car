@@ -1,0 +1,14 @@
+APEXLINE (Open-Source Distilled Playable Demo)
+Copyright 2026 APEXLINE Contributors
+
+This product includes software developed with AI assistance under human review
+(see AI_DISCLOSURE.md) and is licensed under the Apache License, Version 2.0
+within the scope defined in OPEN_SOURCE_BOUNDARY.md.
+
+This product includes third-party open-source software and CC0 assets:
+- Rapier 3D SIMD 0.21.0 (Dimforge) - Apache License 2.0
+- Google Draco Decoder - Apache License 2.0
+- Binomial Basis Universal Transcoder - Apache License 2.0
+- Poly Haven PBR Textures & HDR Sky - CC0 1.0 Universal
+
+See THIRD_PARTY_NOTICES.md for full attribution details.
