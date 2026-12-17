@@ -1,4 +1,4 @@
-# APEXLINE · 环球公路旅行（开源蒸馏试玩版 / Open-Source Distilled Playable Demo）
+# APEXLINE · 环球公路旅行
 
 **[下载单文件 Demo](https://github.com/halfmer/Game_car/raw/refs/heads/main/index.html)** · 保存为 `index.html`，用支持 WebGL2 的浏览器打开即可离线游玩。
 
