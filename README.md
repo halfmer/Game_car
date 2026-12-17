@@ -1,6 +1,6 @@
 # APEXLINE · 环球公路旅行
 
-**[下载单文件 Demo](https://github.com/halfmer/Game_car/raw/refs/heads/main/index.html)** · 保存为 `index.html`，用支持 WebGL2 的浏览器打开即可离线游玩。
+下载单文件 Demo：index.html · 保存为 `index.html`，用支持 WebGL2 的浏览器打开即可离线游玩。
 
 ## 2026 年 12 月 17 日更新 · 星湾游乐园与四角挑战
 
