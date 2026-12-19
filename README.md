@@ -3,8 +3,6 @@
 > **基于 WebGL2 + WebAssembly（Rapier 3D 物理引擎）的浏览器端开放世界驾驶试玩版**  
 > 零安装、单文件离线可玩 · 支持键鼠 / 手柄 / 方向盘 · 独立自动挡（AT）与手动挡（MT）双物理引擎
 
-[**⬇ 下载单文件 Demo（`index.html`）**](https://github.com/halfmer/Game_car/raw/refs/heads/main/index.html) · [**🌐 在线试玩（GitHub Pages）**](https://halfmer.github.io/Game_car/) · [**📄 开源界限声明**](./OPEN_SOURCE_BOUNDARY.md)
-
 ---
 
 ## 更新记录 · 2026 年 12 月 19 日（重大内容与物理重做）
